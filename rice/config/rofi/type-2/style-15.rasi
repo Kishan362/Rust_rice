@@ -1,0 +1,92 @@
+/* Rofi Theme — Matugen Dynamic Colors */
+
+@import "colors.rasi"
+
+* {
+    font: "JetBrainsMono Nerd Font 12";
+    background-color: transparent;
+    text-color: @text-main;
+    border: 0px;
+    margin: 0px;
+    padding: 0px;
+    spacing: 0px;
+}
+
+window {
+    location: center;
+    anchor: center;
+    width: 620px;
+    padding: 18px;
+    border: 2px;
+    border-color: @accent;
+    border-radius: 14px;
+    background-color: @bg-base;
+}
+
+mainbox {
+    spacing: 8px;
+    padding: 0px;
+    children: [ inputbar, listview ];
+}
+
+inputbar {
+    spacing: 8px;
+    padding: 10px 14px;
+    border: 1px;
+    border-color: @outline;
+    border-radius: 10px;
+    background-color: @bg-input;
+    children: [ prompt, entry ];
+}
+
+prompt {
+    padding: 0px 8px 0px 0px;
+    text-color: @accent;
+    font: "JetBrainsMono Nerd Font Bold 13";
+}
+
+entry {
+    text-color: @text-main;
+    placeholder-color: @text-muted;
+    font: "JetBrainsMono Nerd Font 13";
+}
+
+listview {
+    lines: 10;
+    columns: 1;
+    spacing: 4px;
+    padding: 4px 0px 0px 0px;
+    scrollbar: true;
+}
+
+element {
+    padding: 9px 12px;
+    spacing: 12px;
+    border-radius: 8px;
+    background-color: transparent;
+    text-color: @text-main;
+}
+
+element selected {
+    background-color: @bg-selected;
+    text-color: @text-on-selected;
+}
+
+element-icon {
+    size: 24px;
+    padding: 0px 2px 0px 0px;
+    background-color: transparent;
+}
+
+element-text {
+    text-color: inherit;
+    vertical-align: 0.5;
+}
+
+scrollbar {
+    width: 6px;
+    border: 0px;
+    handle-width: 6px;
+    handle-color: @accent;
+    background-color: @bg-input;
+}

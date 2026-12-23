@@ -1,0 +1,9 @@
+pub mod clock;
+pub mod mpris;
+pub mod notch;
+pub mod notifications;
+pub mod osd;
+pub mod powermenu;
+pub mod tray;
+pub mod vitals;
+pub mod workspaces;

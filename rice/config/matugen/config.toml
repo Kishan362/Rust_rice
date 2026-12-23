@@ -1,0 +1,39 @@
+[config]
+version_check = false
+fallback_color = "#89b4fa"
+source_color_index = 0
+caching = true
+
+[config.wallpaper]
+set = false
+command = ""
+
+[templates.quickshell]
+input_path = "~/.config/matugen/templates/quickshell.json"
+output_path = "~/.cache/quickshell/colors.json"
+
+[templates.kitty]
+input_path = "~/.config/matugen/templates/kitty.conf"
+output_path = "~/.config/kitty/theme.conf"
+post_hook = "pkill -USR1 kitty || true"
+
+[templates.rofi]
+input_path = "~/.config/matugen/templates/rofi.rasi"
+output_path = "~/.config/rofi/type-2/colors.rasi"
+
+[templates.fish]
+input_path = "~/.config/matugen/templates/colors.fish"
+output_path = "~/.config/fish/conf.d/colors.fish"
+
+[templates.starship]
+input_path = "~/.config/matugen/templates/starship.toml"
+output_path = "~/.config/starship.toml"
+
+[templates.hyprland]
+input_path = "~/.config/matugen/templates/hyprland_colors.lua"
+output_path = "~/.config/hypr/colors.lua"
+post_hook = "hyprctl reload || true"
+
+[templates.niri]
+input_path = "~/.config/matugen/templates/niri.kdl"
+output_path = "~/.config/niri/colors.kdl"

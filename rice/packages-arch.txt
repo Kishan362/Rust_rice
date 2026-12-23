@@ -1,0 +1,50 @@
+# Required Arch Linux packages for the Niri Notch rice
+# Install with: ./install.sh --packages
+# Or manually:  sudo pacman -S --needed $(grep -v '^#' packages-arch.txt)
+
+# Build tools for niri-notch-shell
+base-devel
+pkgconf
+rust
+
+# Compositor, wallpaper, theming
+niri
+awww
+matugen
+gtk4
+gtk4-layer-shell
+
+# Applications and keybindings used by config.kdl
+kitty
+fish
+zsh
+starship
+rofi
+swaylock
+swayidle
+
+# Shell modules / system controls
+wireplumber
+brightnessctl
+networkmanager
+bluez
+bluez-utils
+playerctl
+cliphist
+wl-clipboard
+grim
+slurp
+imagemagick
+
+# Fonts and GTK look
+papirus-icon-theme
+adw-gtk-theme
+ttf-jetbrains-mono-nerd
+btop
+
+# Optional applications referenced by config.kdl (install separately if wanted):
+# nautilus
+# zen-browser
+# discord
+# mpv
+# qt6ct

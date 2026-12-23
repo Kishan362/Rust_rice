@@ -1,0 +1,11 @@
+configuration {
+    show-icons: true;
+    icon-theme: "Papirus-Dark";
+    drun-display-format: "{name}";
+    display-drun: "Applications";
+    disable-history: false;
+    drun-sort: true;
+    sort: true;
+}
+
+@theme "@HOME@/.config/rofi/type-2/style-15.rasi"
